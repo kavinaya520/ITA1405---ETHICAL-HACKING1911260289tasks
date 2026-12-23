@@ -1,0 +1,6 @@
+Criteria,TCP Connect (-sT),SYN (-sS),UDP (-sU)
+Handshake/behaviour,Completes TCP handshake,Half-open TCP probe,UDP probe with inferred state
+Visibility,Completed connection can be logged,SYN probes can be logged,UDP and ICMP activity can be logged
+Privilege requirements,Often no elevated raw-packet privilege,Usually elevated privileges,Usually elevated privileges
+Filtered-port certainty,Can be uncertain,Can be uncertain,Often highly ambiguous
+Protocol coverage,TCP,TCP,UDP
