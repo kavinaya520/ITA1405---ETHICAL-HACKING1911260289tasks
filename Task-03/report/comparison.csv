@@ -1,0 +1,6 @@
+Criteria,Search-engine OSINT,Maltego transforms,Recon-ng modules
+Breadth of entities,Indexed pages/files; depends on index,Linked entity types; depends on transforms,Domains/hosts/contacts; depends on modules and sources
+Ease of pivoting,Manual query changes,Visual graph and chained transforms,Workspace and modular workflow
+Time taken,Measure during lab,Measure during lab,Measure during lab
+Client-facing output,Query log and result table,Exported relationship graph,Workspace report and source list
+Main limitation,Only indexed material; stale results possible,Transform dependency and false links,Module/API/source dependency

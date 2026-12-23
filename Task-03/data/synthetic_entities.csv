@@ -1,0 +1,6 @@
+entity_type,value,notes
+Organization,SentryCare Training Lab,Fictional training persona
+Domain,example.test,Reserved example domain; documentation only
+Subdomain,portal.example.test,Synthetic portal host
+Subdomain,mail.example.test,Synthetic mail host
+RoleEmail,security@example.test,Synthetic role-based contact

@@ -1,0 +1,4 @@
+query,date,lab_domain,result_url,content_category,verification_status,notes
+site:example.test,,,,,Not run,Example row only
+site:example.test filetype:pdf,,,,,Not run,Example row only
+site:example.test intitle:portal,,,,,Not run,Example row only
