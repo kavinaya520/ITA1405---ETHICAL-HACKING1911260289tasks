@@ -1,0 +1,4 @@
+technique,date,lab_asset,lab_ip_or_name,information_type,observation,evidence_file,source,verified_or_illustrative,notes
+Passive OSINT,,,,,,,,,
+Semi-passive,,,,,,,,,
+Active footprinting,,,,,,,,,
