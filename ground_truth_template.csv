@@ -1,0 +1,3 @@
+id,lab_host,seeded_condition,expected_evidence,severity,found_by_manual,found_by_checklist,found_by_automated,notes
+GT01,Lab target 1,[describe safe seeded lab condition],[evidence],,[yes/no],[yes/no],[yes/no],
+GT02,Lab target 2,[describe safe seeded lab condition],[evidence],,[yes/no],[yes/no],[yes/no],

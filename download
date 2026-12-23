@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets and local configuration
+.env
+*.pem
+*.key
+credentials*
+secrets*
+
+# Local logs and potentially sensitive raw scan output
+*.log
+tasks/*/results/*.xml
+tasks/*/results/*.gnmap
+tasks/*/results/*.nmap
+tasks/*/results/*.txt
